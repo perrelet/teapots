@@ -8,7 +8,7 @@ description: >
   falsifiable instrument — stress it on the weirdest cases first, let categories
   emerge from real entries rather than pre-inventing them, bind every rule to the
   boundary where it breaks, and keep the whole system pointed at the thesis (the
-  "golden braid" + the two hypotheses). Lean in whenever you TOUCH the schema or
+  "golden braid" + the self-reference hypothesis). Lean in whenever you TOUCH the schema or
   hit a classification that doesn't obviously fit — the temptation is to slot
   things in without re-examining whether the facets still hold; don't. NOT for
   writing entry prose or sourcing quotes (a Scribe bench), NOT for build-views.py
@@ -43,8 +43,9 @@ sub-schema (`char:role`, `char:arc`). Everything else is open and still moving.
 - **Don't pre-invent open vocabulary; let a real entry force each term, then log it
   in `SCHEMA.md`'s changelog.** Holds for `mode`, `tags`, `domain`, `form`. Does
   NOT hold for the closed structural axes — `ontology` is a deliberate fixed set,
-  `centrality` is binary, `spout` is yes/no/n-a — those you *design up front and
-  defend*. The tell: if two careful people would disagree on the value, it's
+  `centrality` is binary — those you *design up front and defend*, and retire when
+  they stop discriminating (`spout`, retired 2026-07-05; see the SCHEMA changelog).
+  The tell: if two careful people would disagree on the value, it's
   open-vocab (emerge); if it's a structural bet about the domain, it's closed
   (design).
 - **Bind every rule to its falsification test, in the changelog, or it's
@@ -53,12 +54,12 @@ sub-schema (`char:role`, `char:arc`). Everything else is open and still moving.
   agent can't falsify, they can't trust, and won't use.
 - **Referential links are typed, sparse, hand-authored; thematic kinship is tags,
   queried.** The instant you want to link two entries because they "share a vibe"
-  (self-naming, spout, celestial), that is a *tag*, not an edge. Edges (`responds-to`,
+  (self-naming, celestial), that is a *tag*, not an edge. Edges (`responds-to`,
   `alludes-to`, `namesake`, …) are only for "A knows about / derives from B." This
   keeps the graph legible instead of a hairball.
 - **Every entry earns its place by tying to the thesis.** The `## In the braid`
-  section is the test, not decoration: if you cannot connect a teapot to the two
-  hypotheses (spout / self-reference) or a motif cluster, question whether it
+  section is the test, not decoration: if you cannot connect a teapot to the
+  self-reference hypothesis or a motif cluster, question whether it
   passes the centrality gate. This corpus is thesis-driven, not a neutral catalog —
   that is *why* the Curator cut generic entries (a retail teapot, a generic
   museum) and kept a peripheral one only to demonstrate the gate.
@@ -110,12 +111,11 @@ Where the edge was when I stopped — the high-entropy regions, most open first:
   completeness pass added modes. Open question the next agent inherits: does mode
   ever lock, or is it permanently open like tags? Watch for two modes that always
   co-occur (candidates to merge) or one mode used once (candidate to fold).
-- **The two hypotheses are suggestive, not proven — and the corpus is not a random
-  sample.** I chose the 42 entries; a future agent can trivially bias the "findings"
-  by adding entries that confirm spout/self-reference. Guard against this: when the
-  corpus grows, actively look for teapots that would *violate* the spout hypothesis
-  (a spout-central teapot that is conceptual? a self-naming teapot that isn't
-  virtual/performative?). The value is in the counterexamples.
+- **The self-reference hypothesis is suggestive, not proven — and the corpus is
+  not a random sample.** I chose the 42 entries; a future agent can trivially bias
+  the "findings" by adding entries that confirm it. Guard against this: when the
+  corpus grows, actively look for teapots that would *violate* it (a self-naming
+  teapot that isn't virtual or performative?). The value is in the counterexamples.
 - **`stance` is the weakest axis.** Its semantics ("whose attitude — the work's,
   ours, the subject's?") were ambiguous; I patched it to "the attitude the example
   embodies" with `n-a` for natural forms. It is the least load-bearing facet and
@@ -168,3 +168,6 @@ own grammar. That is the Taxonomist's whole disposition.
   stress swings, the emergence discipline for open vocabularies, and the
   thesis-binding centrality gate. Frontier left wide on mode-vocab closure,
   hypothesis confirmation-bias, and the `stance` axis.
+- 2026-12-08 · Claude (Opus 5.5) · brought in line with the spout axis's
+  retirement, which landed the same day as this skill and after it: one hypothesis
+  (self-reference), and `spout` gone from the closed-axis and tag examples.
