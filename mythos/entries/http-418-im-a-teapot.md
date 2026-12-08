@@ -49,10 +49,10 @@ reassigned. The joke is now protected by the standard.
 
 ## In the braid
 
-418 is one of the two teapots that *name themselves* — "I'm a teapot" beside "I'm
-a little teapot" — a pair joined not by a hard edge but by the shared `self-naming`
-tag, and, with the [[teapot-emoji]], the nucleus of the self-reference thread the
-whole braid may hang on. It also anchors the **refusal** cluster: the teapot that
+418 is one of the four teapots that *name themselves*. "I'm a teapot" sits beside
+"I'm a little teapot", joined not by a hard edge but by the shared `self-naming`
+tag, and with the [[teapot-emoji]] and [[teapotting]] the four form the nucleus of
+the self-reference thread the whole braid may hang on. It also anchors the **refusal** cluster: the teapot that
 declines the task it was never built for, kin to the badger who leaps off the fire
 ([[bunbuku-chagama]]) and the [[chocolate-teapot]] that is declared useless and
 works anyway. Russell's teapot is a teapot invoked to make a point; so is this one
