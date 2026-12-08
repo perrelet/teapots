@@ -30,4 +30,4 @@ clouds of the Milky Way's centre rise from the *spout*, so the sky appears to
 show steam pouring from a celestial teapot. The same `found-form` phenomenon as
 [[teapot-rock]], projected onto the stars instead of sandstone (queryable
 together by the `pareidolia` tag). The spout is what makes the whole picture
-work — the dense star clouds of the galactic centre rising from it like steam.
+work.
