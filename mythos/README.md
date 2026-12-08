@@ -13,8 +13,8 @@ re-sorted rather than pre-sorted.
   [hypotheses](views/hypotheses.md) · [by-ontology](views/by-ontology.md) ·
   [by-mode](views/by-mode.md) · [by-domain](views/by-domain.md).
 
-**Status: Phase 2 complete; citations verified; curatorial + completeness passes
-done.** 40 central entries + 2 peripheral contrast entries (42 files), all faceted
+**Status: Phase 2 complete; citations verified (Teapot Rock is still
+`needs-check`); curatorial + completeness passes done.** 40 central entries + 2 peripheral contrast entries (42 files), all faceted
 against the stabilised schema. Grouped below by `ontology` — the central/thesis
 axis.
 
@@ -24,7 +24,7 @@ axis.
 | Entry | Mode | Year |
 |---|---|---|
 | [Russell's Teapot](entries/russells-teapot.md) | epistemological | 1952 |
-| [Perrelet's Teapot](entries/perrelets-teapot.md) | epistemological · veneration | contemp. |
+| [Perrelet's Teapot](entries/perrelets-teapot.md) | epistemological · veneration · hospitality | 2014 |
 
 ### material — a physical teapot, teapot-shaped object, or teapot-phenomenon
 | Entry | Mode | Year |
@@ -105,7 +105,7 @@ Entries that **fail** the centrality gate, kept only to show the gate working.
 | [The Teapot Dome Scandal](entries/teapot-dome-scandal.md) | scandal-power | linguistic | teapot is a namesake 3 hops removed — not the tenant |
 | [Operation Cosmic Teapot](entries/operation-cosmic-teapot.md) | satire | linguistic | no teapot in the book — title is a Russell allusion only |
 
-## Early hypothesis signals (n=36)
+## Early hypothesis signals (n=40)
 
 - **Spout hypothesis** — *retired 2026-07-05 as a false category* (see the SCHEMA
   changelog). Under the centrality gate a genuine teapot is always the tenant, so
